@@ -1,0 +1,16 @@
+TC_001
+Scenario:Verify if user is able to login with valid credentials
+Pre-condition: User must already have account created
+Required Data: URL=https://demowebshop.tricentis.com/
+			   Email=pranalimore675@gmail.com
+			   Password=Pranali@12345	
+Steps:
+1.Launch Browser(Chrome)
+2.Navigate ti Demo Web Shop
+3.click on login link
+4.Enter valid email and password
+5.click pon login button
+6.click on account link
+7.Verify if user is navigate to "my account" page
+8.click on logout link
+9.verify if user is able to navigated to home page.
